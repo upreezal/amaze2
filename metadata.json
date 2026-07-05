@@ -1,0 +1,6 @@
+{
+  "name": "AMAZE INDONESIA",
+  "description": "Premium Modest Fashion - Gamis, Abaya, dan Jubah Mewah Eksklusif",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
